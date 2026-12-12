@@ -1,0 +1,6 @@
+{
+  "name": "Alex Mercer — Developer Portfolio",
+  "description": "Dark editorial developer portfolio featuring a live multi-agent build animation, interactive flagship system architecture explorer, filterable project matrix with case-study modals, and a reactive particle-field contact stage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
